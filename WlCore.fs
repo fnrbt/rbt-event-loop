@@ -1,6 +1,6 @@
 /// Core Wayland-style types ported from wlroots
 /// This mirrors wl_list, wl_signal, wl_listener patterns
-module Composit.WlCore
+module Rbt.EventLoop.WlCore
 
 open System
 open System.Collections.Generic

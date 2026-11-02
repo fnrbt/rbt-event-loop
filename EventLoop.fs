@@ -1,13 +1,13 @@
 /// Event loop implementation using io_uring
 /// Modern Linux async I/O with F# Span/Memory
-module Composit.EventLoop
+module Rbt.EventLoop.EventLoop
 
 open System
 open System.Buffers
 open System.Collections.Generic
 open System.Runtime.InteropServices
 open Microsoft.FSharp.NativeInterop
-open Composit.WlCore
+open Rbt.EventLoop.WlCore
 
 #nowarn "9"  // Unverifiable IL due to native interop
 
